@@ -28,3 +28,7 @@ jobs:
 
       - name: Run tests
         run: npm test
+
+      - name: Print clear success message
+        if: success()
+        run: echo "✔ All tests passed on Node ${{ matrix.node-version }}"
